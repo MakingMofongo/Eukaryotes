@@ -1,0 +1,55 @@
+# Protists Taxonomy IDs for Deep-Sea eDNA Research
+# Generated: 2025-09-13 03:35:25.516438
+# Total entries: 50
+# Format: TaxID	Scientific_Name	Rank	Keywords
+
+1431121	Acineta sp. (in: ciliates)	species	ciliate
+2046034	Actinella sp. (in: diatoms)	species	diatom
+1923973	Actinocyclus sp. (in: diatoms)	species	diatom
+2773145	Agonopterix conciliatella	species	ciliate
+2862140	Amicula sp. (in: diatoms)	species	diatom
+1960789	Biremis sp. (in: diatoms)	species	diatom
+2046200	Bryophyllum sp. (in: ciliates)	species	ciliate
+2046207	Bursaria sp. (in: ciliates)	species	ciliate
+3019177	Campanella sp. (in: ciliates)	species	ciliate
+263007	Ceratium-like dinoflagellate HZ-2004	species	dinoflagellate, flagellate
+576876	Chlamydomonas sp. ex Foraminifera MH-2008	species	foraminifera
+414673	Ciliate sp. NCMS0601	species	ciliate
+289479	Ciliate sp. WFg2	species	ciliate
+242046	Convoluta convoluta diatom endosymbiont	species	diatom
+188959	Costa Rica flagellate	species	flagellate
+2046356	Ctenophora sp. (in: diatoms)	species	diatom, ctenophora
+375024	Cycloclypeus carpenteri diatom endosymbiont 1	species	diatom
+375025	Cycloclypeus carpenteri diatom endosymbiont 2	species	diatom
+375026	Cycloclypeus carpenteri diatom endosymbiont 3	species	diatom
+375189	Cycloclypeus carpenteri diatom endosymbiont 4	species	diatom
+2046374	Cyclophora sp. (in: diatoms)	species	diatom
+2046378	Cyclotrichium sp. (in: ciliates)	species	ciliate
+576716	Diatom endosymbiont ex foraminifera MH-2008	species	diatom, foraminifera
+2699475	Diatom endosymbiont of Kryptoperidinium sp.	species	diatom
+2599169	Diatom plastids in Baicalellia solaris	species	diatom
+2599170	Diatom plastids in Pogaina paranygulgus	species	diatom
+449132	Diatoma cf. tenuis	species	diatom
+426640	Diatoma elongata	species	diatom
+196633	Diatoma hyemalis	species	diatom
+515476	Diatoma moniliforme	species	diatom
+2728206	Diatoma sp.	species	diatom
+426639	Diatoma tenuis	species	diatom
+426641	Diatoma vulgaris	species	diatom
+2203424	Diatomophthora drebesii	species	diatom
+2358464	Diatomophthora gillii	species	diatom
+2681712	Diatomophthora perforans	species	diatom
+245416	Diploneuron diatomophilum	species	diatom
+1079368	Durinskia baltica diatom endosymbiont	species	diatom
+2054278	Durinskia occulata diatom endosymbiont	species	diatom
+2126236	Fallacia sp. (in: diatoms)	species	diatom
+185789	Foraminifera environmental sample	species	foraminifera
+2200954	Foraminifera sp.	species	foraminifera
+1833894	Foraminifera sp. 1 MH-2016	species	foraminifera
+1735262	Foraminifera sp. 17247	species	foraminifera
+1735263	Foraminifera sp. 17248	species	foraminifera
+1852250	Foraminifera sp. 2 MH-2016	species	foraminifera
+350040	Foraminifera sp. AM1	species	foraminifera
+350041	Foraminifera sp. AM2	species	foraminifera
+350042	Foraminifera sp. AM4	species	foraminifera
+903165	Foraminifera sp. BOLD:AAG1170	species	foraminifera

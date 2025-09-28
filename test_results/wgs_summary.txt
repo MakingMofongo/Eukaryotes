@@ -1,0 +1,11 @@
+WGS Download Test Summary
+========================
+Date: Saturday 13 September 2025 03:27:32 AM IST
+Total taxonomy groups tested: 4
+Total WGS projects found: 16
+
+Groups tested:
+- Porifera (taxid: 6040): 4 projects
+- Ciliophora (taxid: 5878): 4 projects
+- Cnidaria (taxid: 6073): 4 projects
+- Mollusca_small (taxid: 6447): 4 projects

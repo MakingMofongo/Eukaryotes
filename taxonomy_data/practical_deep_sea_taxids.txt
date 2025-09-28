@@ -1,0 +1,41 @@
+# Practical Deep-Sea Taxonomy IDs for eDNA Research
+# Focus on higher taxonomic levels with available WGS data
+# Generated: 2025-09-13 03:37:07.958590
+# Total entries: 25
+# Format: Group_Name	TaxID	Description
+
+
+# Core Groups
+Eukaryota_domain	2759	All eukaryotic organisms
+
+# Protists
+Stramenopiles	33634	Major protist group including diatoms
+Alveolata	33630	Protists including ciliates and dinoflagellates
+Rhizaria	543769	Protists including foraminifera and radiolaria
+Amoebozoa	554915	Amoeboid protists
+Excavata	2611341	Flagellated protists
+Foraminifera	33073	Shelled marine protists
+Radiolaria	2159	Marine protists with silica shells
+Ciliophora	5878	Ciliated protists
+Dinoflagellata	2864	Marine flagellates
+Bacillariophyta	2836	Diatoms
+
+# Cnidarians
+Cnidaria	6073	Corals, jellyfish, sea anemones
+Anthozoa	6101	Corals and sea anemones
+Scyphozoa	6145	True jellyfish
+Hydrozoa	6074	Hydroids and small jellyfish
+
+# Metazoans
+Metazoa	33208	All multicellular animals
+Porifera	6040	Sponges (abundant in deep sea)
+Mollusca	6447	Mollusks (snails, clams, squid)
+Arthropoda	6656	Crustaceans and relatives
+Echinodermata	7586	Sea stars, sea urchins, sea cucumbers
+Annelida	6340	Segmented worms
+Nematoda	6231	Roundworms
+
+# Fungi
+Fungi	4751	All fungi including marine species
+Ascomycota	4890	Largest fungal phylum
+Basidiomycota	5204	Mushrooms and relatives

@@ -1,0 +1,11 @@
+# Priority Subset for Immediate Testing
+# Groups most likely to have WGS data and be relevant for deep-sea eDNA
+# Generated: 2025-09-13 03:37:07.958844
+# Format: Group_Name	TaxID
+
+Cnidaria	6073
+Porifera	6040
+Ciliophora	5878
+Foraminifera	33073
+Mollusca	6447
+Stramenopiles	33634

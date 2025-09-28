@@ -1,0 +1,32 @@
+# Marine and Deep-sea Eukaryotic Groups
+# Format: Group_Name	TaxID	Scientific_Name	Rank
+
+# Protists
+Protists	33634	Stramenopiles	clade
+# -> 15549 total descendants, 13017 species
+Protists	4751	Fungi	kingdom
+# -> 211128 total descendants, 190956 species
+
+# Cnidaria
+Cnidaria	6073	Cnidaria	phylum
+# -> 16393 total descendants, 13768 species
+
+# Metazoa
+Metazoa	33208	Metazoa	kingdom
+# -> 1245290 total descendants, 1096153 species
+
+# Porifera
+Porifera	6040	Porifera	phylum
+# -> 7018 total descendants, 5806 species
+
+# Mollusca
+Mollusca	6447	Mollusca	phylum
+# -> 48901 total descendants, 39166 species
+
+# Arthropoda
+Arthropoda	6656	Arthropoda	phylum
+# -> 962922 total descendants, 866723 species
+
+# Ciliophora
+Ciliophora	5878	Ciliophora	phylum
+# -> 5810 total descendants, 4085 species

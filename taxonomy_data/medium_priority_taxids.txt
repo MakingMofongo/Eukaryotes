@@ -1,0 +1,55 @@
+# Medium Priority Taxonomy IDs for Deep-Sea eDNA Research
+# Generated: 2025-09-13 03:35:25.515990
+# Total entries: 50
+# Format: TaxID	Scientific_Name	Rank	Keywords
+
+560514	Abgrallaspis perseae	species	sea
+2516302	Abutilon hulseanum	species	sea
+3083495	Acacia grisea	species	sea
+3083536	Acacia wiseana	species	sea
+2906939	Acalypha grisea	species	sea
+692372	Acanthobothrium oceanharvestae	species	ocean
+1525824	Acanthodoris atrogriseata	species	sea
+2920988	Aceria litseae	species	sea
+130090	Acharagma roseanum	species	sea
+705131	Acharia nesea	species	sea
+120397	Achlya treleaseana	species	sea
+197681	Acis rosea	species	sea
+2491954	Acrapex biroseata	species	sea
+43695	Acrasis rosea	species	sea
+1508272	Acrodontium neolitseae	species	sea
+721888	Acronicta grisea	species	sea
+2038796	Acutaspis perseae	species	sea
+1007394	Adeixis griseata	species	sea
+2708150	Aechmea flavorosea	species	sea
+714018	Aechmea purpureorosea	species	sea
+4487	Aegilops searsii	species	sea
+339046	Aerides rosea	species	sea
+57518	Agapetes hosseana	species	sea
+2873800	Agissea amadoi	species	sea
+680461	Agissea cf. inamoena	species	sea
+2873801	Agissea densissima	species	sea
+339589	Agissea distenta	species	sea
+339590	Agissea harveyana	species	sea
+339588	Agissea inamoena	species	sea
+449125	Agissea orientalis	species	sea
+3021228	Agissea sp. 1	species	sea
+3162982	Agissea sp. 1 TNE	species	sea
+3021229	Agissea sp. 2	species	sea
+3162983	Agissea sp. 2 TNE	species	sea
+3021230	Agissea sp. 3	species	sea
+3021231	Agissea sp. 4	species	sea
+3021232	Agissea sp. 5	species	sea
+3021233	Agissea sp. 6	species	sea
+508057	Agissea stoechas	species	sea
+2873803	Agissea taberniforma	species	sea
+2921090	Agissea teruruhau	species	sea
+508060	Agissea valentinii	species	sea
+2873802	Agissea villatlantica	species	sea
+2873804	Agissea yemonjasagbae	species	sea
+1192278	Agraylea cf. saltesea BOLD:AAJ6678	species	sea
+1192218	Agraylea saltesea	species	sea
+1562714	Aidanosagitta cf. oceania YP-2014	species	ocean
+392981	Aitchisonia rosea	species	sea
+2137963	Alaria paradisea	species	sea
+999305	Alasea corniculata	species	sea

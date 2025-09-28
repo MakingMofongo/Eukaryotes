@@ -1,0 +1,55 @@
+# High Priority Taxonomy IDs for Deep-Sea eDNA Research
+# Generated: 2025-09-13 03:35:25.511044
+# Total entries: 50
+# Format: TaxID	Scientific_Name	Rank	Keywords
+
+55812	'Loihi Seamount' perviate pogonophoran	species	seamount, sea
+3022856	Abyssalia aff. foliformis	species	abyssal
+3022855	Abyssalia foliformis	species	abyssal
+1312458	Acanthodoras sp. 2 'deep scute'	species	deep
+1288470	Alvinocaris sp. NW Eifuku Seamount	species	seamount, sea
+1288468	Alvinocaris sp. NW Rota Seamount	species	seamount, sea
+3014177	Amphidiscella abyssalis	species	abyssal
+3024902	Astatotilapia sp. 'little deep water'	species	deep
+3385382	Aulonocara sp. 'deep'	species	deep
+2833411	Barbelia abyssalis	species	abyssal
+2698224	Bathyalcyon robustum	species	bathyal
+2913293	Bathyallogromia olivacea	species	bathyal
+2913292	Bathyallogromia sp.	species	bathyal
+1051364	Bathyallogromia weddellensis	species	bathyal
+1821527	Ceuthophilus sp. Geo_403_TX_Edw_Deep	species	deep
+1821528	Ceuthophilus sp. Geo_405_TX_Edw_Deep	species	deep
+1821529	Ceuthophilus sp. Geo_406_TX_Edw_Deep	species	deep
+1821530	Ceuthophilus sp. Geo_416_TX_Edw_Deep	species	deep
+450126	Chiridiella abyssalis	species	abyssal
+1652526	Coptodon sp. 'deep'	species	deep
+2032678	Cryptonemia abyssalis	species	abyssal
+551632	Dalzellia sp. TNS:Pradeep90002	species	deep
+551633	Dalzellia sp. TNS:Pradeep90005	species	deep
+880228	Deepstaria enigmatica	species	deep
+3231954	Dentatisis bathyalis	species	bathyal
+163622	Diplotaxodon sp. 'deep'	species	deep
+3230524	Epimeria abyssalis	species	abyssal
+470420	Epizoanthus sp. 'Deep Mediterranea' 1	species	deep
+470421	Epizoanthus sp. 'Deep Mediterranea' 2	species	deep
+3004506	Eugerdella cf. kurabyssalis	species	abyssal
+2748111	Eugerdella cf. kurabyssalis KB2Des092	species	abyssal
+2748112	Eugerdella cf. kurabyssalis KB2Des094	species	abyssal
+2748113	Eugerdella cf. kurabyssalis KB2Des095	species	abyssal
+2748114	Eugerdella cf. kurabyssalis KB2Des097	species	abyssal
+2748115	Eugerdella cf. kurabyssalis KB2Des098	species	abyssal
+2748116	Eugerdella cf. kurabyssalis KB2Des099	species	abyssal
+2748117	Eugerdella cf. kurabyssalis KB2Des108	species	abyssal
+2748118	Eugerdella cf. kurabyssalis KB2Des110	species	abyssal
+2748119	Eugerdella cf. kurabyssalis KB2Des111	species	abyssal
+2748120	Eugerdella cf. kurabyssalis KB2Des112	species	abyssal
+2748121	Eugerdella cf. kurabyssalis KB2Des114	species	abyssal
+2748122	Eugerdella cf. kurabyssalis KB2Des117	species	abyssal
+2748123	Eugerdella cf. kurabyssalis KB2Des121	species	abyssal
+2748124	Eugerdella cf. kurabyssalis KB2Des122	species	abyssal
+2748125	Eugerdella cf. kurabyssalis KB2Des123	species	abyssal
+2748126	Eugerdella cf. kurabyssalis KB2Des125	species	abyssal
+2748127	Eugerdella cf. kurabyssalis KB2Des168	species	abyssal
+2748128	Eugerdella cf. kurabyssalis KB2Des169	species	abyssal
+2748129	Eugerdella cf. kurabyssalis KB2Des171	species	abyssal
+2748130	Eugerdella cf. kurabyssalis KB2Des175	species	abyssal

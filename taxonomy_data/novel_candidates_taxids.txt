@@ -1,0 +1,55 @@
+# Novel Candidates Taxonomy IDs for Deep-Sea eDNA Research
+# Generated: 2025-09-13 03:35:25.518343
+# Total entries: 50
+# Format: TaxID	Scientific_Name	Rank	Keywords
+
+2825979	Aborjinia corallicola	species	coral
+2767348	Acantharia sp. Ac16	species	acantharia
+2767349	Acantharia sp. Ac17	species	acantharia
+2767347	Acantharia sp. Ac6	species	acantharia
+2876335	Acantharia sp. Aca11	species	acantharia
+2876211	Acantharia sp. Aca2	species	acantharia
+2876332	Acantharia sp. Aca4	species	acantharia
+2876333	Acantharia sp. Aca5	species	acantharia
+2876334	Acantharia sp. Aca7	species	acantharia
+1239444	Acantharia sp. JD-2012	species	acantharia
+1286072	Acantharia sp. Pec5	species	acantharia
+2876336	Acantharia sp. SW1	species	acantharia
+2876337	Acantharia sp. SW2	species	acantharia
+2876338	Acantharia sp. SW3	species	acantharia
+703023	Acantharian sp. 6201	species	acantharia
+703024	Acantharian sp. 6204	species	acantharia
+703025	Acantharian sp. 6205	species	acantharia
+342632	Acanthephyra pelagica	species	pelagic
+2738012	Aegla uruguayana complex sp. 1 Montecoral	species	coral
+2738013	Aegla uruguayana complex sp. 2 Montecoral	species	coral
+2528147	Aeneator benthicolus	species	benthic
+1069859	Alcithoe benthicola	species	benthic
+124279	Alcyonium coralloides	species	coral
+2817872	Aleurodiscus coralloides	species	coral
+164090	Allogromiid sp. A26	species	gromiid
+1699839	Allogromiid sp. ICEMON 7	species	gromiid
+1699840	Allogromiid sp. ICEMON 8	species	gromiid
+1395591	Allogromiidae sp. 3807	species	gromiid
+474082	Allogromiidae sp. NP1	species	gromiid
+3161295	Aloe corallina	species	coral
+57979	Alopias pelagicus	species	pelagic
+2008650	Alsidium corallinum	species	coral
+2171730	Ammonia corallinarum	species	coral
+168639	Amphitretus pelagicus	species	pelagic
+2546305	Anemone ajanensis	species	anemone
+1077388	Anemone albana	species	anemone
+2291097	Anemone altaica	species	anemone
+2546306	Anemone ambigua	species	anemone
+416981	Anemone amurensis	species	anemone
+1164855	Anemone anemonoides	species	anemone
+142243	Anemone antucensis	species	anemone
+1077385	Anemone apennina	species	anemone
+2546308	Anemone aurea	species	anemone
+1529108	Anemone baicalensis	species	anemone
+3132220	Anemone baissunensis	species	anemone
+1077386	Anemone baldensis	species	anemone
+666737	Anemone balliana	species	anemone
+1534435	Anemone begoniifolia	species	anemone
+666721	Anemone berlandieri	species	anemone
+3132305	Anemone biflora	species	anemone

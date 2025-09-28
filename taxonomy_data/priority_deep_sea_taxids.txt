@@ -1,0 +1,45 @@
+# Priority Deep-Sea Taxonomy IDs for Immediate WGS Download
+# Generated: 2025-09-13 03:35:25.518528
+# Total entries: 40
+# Format: TaxID	Scientific_Name	Rank
+
+55812	'Loihi Seamount' perviate pogonophoran	species
+3022856	Abyssalia aff. foliformis	species
+3022855	Abyssalia foliformis	species
+1312458	Acanthodoras sp. 2 'deep scute'	species
+1288470	Alvinocaris sp. NW Eifuku Seamount	species
+1288468	Alvinocaris sp. NW Rota Seamount	species
+3014177	Amphidiscella abyssalis	species
+3024902	Astatotilapia sp. 'little deep water'	species
+3385382	Aulonocara sp. 'deep'	species
+2833411	Barbelia abyssalis	species
+1431121	Acineta sp. (in: ciliates)	species
+2046034	Actinella sp. (in: diatoms)	species
+1923973	Actinocyclus sp. (in: diatoms)	species
+2773145	Agonopterix conciliatella	species
+2862140	Amicula sp. (in: diatoms)	species
+1960789	Biremis sp. (in: diatoms)	species
+2046200	Bryophyllum sp. (in: ciliates)	species
+2046207	Bursaria sp. (in: ciliates)	species
+3019177	Campanella sp. (in: ciliates)	species
+263007	Ceratium-like dinoflagellate HZ-2004	species
+576876	Chlamydomonas sp. ex Foraminifera MH-2008	species
+414673	Ciliate sp. NCMS0601	species
+289479	Ciliate sp. WFg2	species
+242046	Convoluta convoluta diatom endosymbiont	species
+188959	Costa Rica flagellate	species
+1342360	Alternaria axiaeriisporifera	species
+2681256	Alternaria chlamydosporifera	species
+696705	Annelida environmental sample	species
+2813593	Annelida sp.	species
+2924126	Annelida sp. 2mm_0034	species
+2924127	Annelida sp. 2mm_0313	species
+2924128	Annelida sp. 2mm_0373	species
+2924129	Annelida sp. 2mm_0441	species
+2924130	Annelida sp. 2mm_0452	species
+2924131	Annelida sp. 2mm_0543	species
+2924132	Annelida sp. 2mm_0544	species
+2924133	Annelida sp. 2mm_0546	species
+2924134	Annelida sp. 2mm_0550	species
+2924135	Annelida sp. 2mm_0615	species
+2924136	Annelida sp. 2mm_0653	species

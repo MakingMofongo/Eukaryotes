@@ -1,0 +1,55 @@
+# Metazoans Taxonomy IDs for Deep-Sea eDNA Research
+# Generated: 2025-09-13 03:35:25.516851
+# Total entries: 50
+# Format: TaxID	Scientific_Name	Rank	Keywords
+
+1342360	Alternaria axiaeriisporifera	species	porifera
+2681256	Alternaria chlamydosporifera	species	porifera
+696705	Annelida environmental sample	species	annelida
+2813593	Annelida sp.	species	annelida
+2924126	Annelida sp. 2mm_0034	species	annelida
+2924127	Annelida sp. 2mm_0313	species	annelida
+2924128	Annelida sp. 2mm_0373	species	annelida
+2924129	Annelida sp. 2mm_0441	species	annelida
+2924130	Annelida sp. 2mm_0452	species	annelida
+2924131	Annelida sp. 2mm_0543	species	annelida
+2924132	Annelida sp. 2mm_0544	species	annelida
+2924133	Annelida sp. 2mm_0546	species	annelida
+2924134	Annelida sp. 2mm_0550	species	annelida
+2924135	Annelida sp. 2mm_0615	species	annelida
+2924136	Annelida sp. 2mm_0653	species	annelida
+2924137	Annelida sp. 2mm_0655	species	annelida
+2924138	Annelida sp. 2mm_0656	species	annelida
+2924139	Annelida sp. 2mm_0663	species	annelida
+1651971	Annelida sp. BOLD:AAV0358	species	annelida
+1629189	Annelida sp. BOLD:ACQ1279	species	annelida
+1629190	Annelida sp. BOLD:ACQ1281	species	annelida
+1629191	Annelida sp. BOLD:ACQ1680	species	annelida
+1629192	Annelida sp. BOLD:ACQ1681	species	annelida
+1629193	Annelida sp. BOLD:ACQ1682	species	annelida
+1629194	Annelida sp. BOLD:ACQ1901	species	annelida
+1629195	Annelida sp. BOLD:ACQ2783	species	annelida
+1629196	Annelida sp. BOLD:ACQ2837	species	annelida
+1629197	Annelida sp. BOLD:ACQ5267	species	annelida
+1629198	Annelida sp. BOLD:ACQ7538	species	annelida
+1629199	Annelida sp. BOLD:ACQ7539	species	annelida
+1629200	Annelida sp. BOLD:ACQ7541	species	annelida
+1629201	Annelida sp. BOLD:ACQ7975	species	annelida
+1629202	Annelida sp. BOLD:ACQ7977	species	annelida
+1629203	Annelida sp. BOLD:ACQ7978	species	annelida
+1629204	Annelida sp. BOLD:ACQ9976	species	annelida
+1629205	Annelida sp. BOLD:ACR0070	species	annelida
+1629206	Annelida sp. BOLD:ACR0071	species	annelida
+1629207	Annelida sp. BOLD:ACR0123	species	annelida
+1629208	Annelida sp. BOLD:ACR0174	species	annelida
+1629209	Annelida sp. BOLD:ACR0175	species	annelida
+1629210	Annelida sp. BOLD:ACR0234	species	annelida
+1629211	Annelida sp. BOLD:ACR0235	species	annelida
+1629212	Annelida sp. BOLD:ACR0294	species	annelida
+1629213	Annelida sp. BOLD:ACR0295	species	annelida
+1629214	Annelida sp. BOLD:ACR1013	species	annelida
+1629215	Annelida sp. BOLD:ACR1014	species	annelida
+1629216	Annelida sp. BOLD:ACR3930	species	annelida
+1983885	Annelida sp. C_0150	species	annelida
+1983886	Annelida sp. C_0156	species	annelida
+1983887	Annelida sp. C_0304	species	annelida
